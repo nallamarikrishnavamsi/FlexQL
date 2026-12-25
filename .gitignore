@@ -1,0 +1,15 @@
+*.o
+*.a
+*.exe
+*.db
+*.db-shm
+*.db-wal
+data/
+benchmark
+debug_test
+flexql-server
+flexql-client
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
